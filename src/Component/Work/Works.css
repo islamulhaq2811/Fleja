@@ -1,0 +1,95 @@
+.container-fluid{
+    background: #0a0916;
+    width: 100%;
+    height: 100px;
+    align-items: center;
+    text-align: center;
+    
+}
+.container-fluid .heading h2{
+    font-size: 30px;
+    color: rgb(78, 199, 118);
+    padding-top: 20px;
+  
+    
+}
+.container-fluid h4{
+    font-size: 25px;
+    color: aliceblue;
+    margin-top: 10px;
+}
+.img-container {
+  width: 100%;
+  height: 100vh;         /* full screen height (chahe to adjust kar lo) */
+  display: flex;
+}
+
+.container-Right {
+  width: 50%;
+  height: 50%;
+  overflow: hidden;
+}
+
+.container-Right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.container-left {
+  width: 50%;
+  height: 100%;
+  display: flex;         /* 2 images ko side-by-side karne ke liye */
+  /* flex-direction: column; agar upar-neeche chahiye */
+}
+
+.container-left img {
+  width: 100%;
+  height: 50%;           /* dono images half-half height */
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+
+
+/* .img-container2 {
+  margin-bottom: 50px;
+  width: 100%;
+  height: 100vh; 
+  display: flex;
+}
+
+.container-Right2 {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  
+  overflow: hidden;
+}
+
+.container-Right2 img {
+  width: 100%;
+  height: 50%; 
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.container-left2 {
+  width: 50%;
+  height: 50%;
+  overflow: hidden;
+}
+
+.container-left2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.container-Right2 img:hover,
+.container-left2 img:hover {
+  transform: scale(1.05);
+} */

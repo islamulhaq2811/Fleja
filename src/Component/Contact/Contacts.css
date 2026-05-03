@@ -1,0 +1,51 @@
+.contact-banner {
+  width: 100%;
+  height: 60vh;
+  background-color: #6bdf75; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-align: center;
+  position: relative;
+}
+
+.banner-content {
+  position: relative;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.banner-content h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.banner-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.banner-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.contact-btn {
+  background: #28a745; /* Green button */
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #218838; /* Darker green on hover */
+}

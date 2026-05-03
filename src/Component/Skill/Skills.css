@@ -1,0 +1,94 @@
+.skills-container {
+    width: 100%;
+    padding: 60px 10%;
+    background: #f8f9fa;
+    /* light background */
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-header h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+    border-bottom: 2px solid #28a745;
+    /* green underline */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skills-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.skills-progress {
+    flex: 1;
+    min-width: 300px;
+}
+
+.skill-item {
+    margin-bottom: 20px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #28a745;
+    /* green progress */
+    border-radius: 5px;
+    transition: width 0.6s ease;
+}
+
+.skills-description {
+    flex: 1;
+    min-width: 300px;
+}
+
+.skills-description h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.skills-description p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.button button {
+    background: #28a745;
+    width: 80px;
+    height: 40px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
